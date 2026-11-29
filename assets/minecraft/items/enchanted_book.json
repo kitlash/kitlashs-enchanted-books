@@ -166,6 +166,12 @@
 						"model": "minecraft:item/luck_of_the_sea_max"
 					}},
 					{"when": {
+						"minecraft:lunge": 3
+					}, "model": {
+						"type": "minecraft:model",
+						"model": "minecraft:item/lunge_max"
+					}},
+					{"when": {
 						"minecraft:lure": 3
 					}, "model": {
 						"type": "minecraft:model",
@@ -562,6 +568,18 @@
 						"model": "minecraft:item/luck_of_the_sea"
 					}},
 					
+					{"when": {
+						"minecraft:lunge": 2
+					}, "model": {
+						"type": "minecraft:model",
+						"model": "minecraft:item/lunge"
+					}},
+					{"when": {
+						"minecraft:lunge": 1
+					}, "model": {
+						"type": "minecraft:model",
+						"model": "minecraft:item/lunge"
+					}},
 
 					{"when": {
 						"minecraft:lure": 2
